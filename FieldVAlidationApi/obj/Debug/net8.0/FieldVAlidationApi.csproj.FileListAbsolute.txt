@@ -1,0 +1,11 @@
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\bin\Debug\net8.0\FieldVAlidationApi.deps.json
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\bin\Debug\net8.0\FieldVAlidationApi.dll
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\bin\Debug\net8.0\FieldVAlidationApi.pdb
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\obj\Debug\net8.0\FieldVAlidationApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\obj\Debug\net8.0\FieldVAlidationApi.AssemblyInfoInputs.cache
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\obj\Debug\net8.0\FieldVAlidationApi.AssemblyInfo.cs
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\obj\Debug\net8.0\FieldVAlidationApi.csproj.CoreCompileInputs.cache
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\obj\Debug\net8.0\FieldVAlidationApi.dll
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\obj\Debug\net8.0\refint\FieldVAlidationApi.dll
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\obj\Debug\net8.0\FieldVAlidationApi.pdb
+C:\Users\SystemAra\RiderProjects\ClubMembersApp\FieldVAlidationApi\obj\Debug\net8.0\ref\FieldVAlidationApi.dll
